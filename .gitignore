@@ -1,0 +1,22 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+target/
+build/
+coverage/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Local keypair files
+id.json
+
+# Tooling
+*.tsbuildinfo
+.vercel/
+.DS_Store
+npm-debug.log*
